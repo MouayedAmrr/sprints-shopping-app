@@ -1,0 +1,30 @@
+{
+  "appTitle": "متجر جمالي",
+  "welcome": "مرحبًا بك في متجر جمالي",
+  "signUp": "تسجيل جديد",
+  "signIn": "تسجيل الدخول",
+  "fullName": "الاسم الكامل",
+  "email": "البريد الإلكتروني",
+  "password": "كلمة المرور",
+  "confirmPassword": "تأكيد كلمة المرور",
+  "accountCreated": "تم إنشاء الحساب بنجاح",
+  "accountSignedIn": "تم تسجيل الدخول بنجاح",
+  "close": "إغلاق",
+  "ourProducts": "منتجاتنا",
+  "hotOffers": "العروض الساخنة",
+  "addToCart": "أضف إلى السلة",
+  "itemAdded": "تمت إضافة العنصر إلى السلة",
+  "productShoes": "حذاء",
+  "productBag": "حقيبة",
+  "productWatch": "ساعة",
+  "productPerfume": "عطر",
+  "offerShoes": "خصم 50% على الأحذية!",
+  "offerBag": "اشترِ واحدة واحصل على الأخرى مجانًا للحقائب!",
+  "offerWatch": "خصم 30% على الساعات!",
+  "offerPerfume": "خصم خاص على العطور!",
+  "offerNewArrivals": "وصلت حديثًا!"
+}
+
+
+
+

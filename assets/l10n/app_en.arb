@@ -1,0 +1,30 @@
+{
+  "appTitle": "Aesthetic Shop",
+  "welcome": "Welcome to Aesthetic Shop",
+  "signUp": "Sign Up",
+  "signIn": "Sign In",
+  "fullName": "Full Name",
+  "email": "Email",
+  "password": "Password",
+  "confirmPassword": "Confirm Password",
+  "accountCreated": "Account created successfully",
+  "accountSignedIn": "Account sign-in successfully",
+  "close": "Close",
+  "ourProducts": "Our Products",
+  "hotOffers": "Hot Offers",
+  "addToCart": "Add to Cart",
+  "itemAdded": "Item added to the cart",
+  "productShoes": "Shoes",
+  "productBag": "Bag",
+  "productWatch": "Watch",
+  "productPerfume": "Perfume",
+  "offerShoes": "50% off on Shoes!",
+  "offerBag": "Buy 1 Get 1 Free Bags!",
+  "offerWatch": "30% off on Watches!",
+  "offerPerfume": "Special Perfume Discount!",
+  "offerNewArrivals": "New Arrivals!"
+}
+
+
+
+
